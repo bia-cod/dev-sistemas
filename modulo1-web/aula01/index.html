@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de cadastro</title>
+</head>
+<body>
+    <header>
+        <h1>Sistema de cadastro</h1>
+        <nav>
+            <a href="#">Inicio</a>
+            <a href="#">cadastro</a>
+            <a href="#">Relatórios</a>
+        </nav>
+    </header>
+    <main>
+        <section id="cadastro">
+            <h2>Novo Cadastro</h2>
+            <form id="form-cadastro" action="#" method="post" novalidate>
+                <fieldset>
+                    <legend>Dados Pessoais</legend>
+
+                    <div class="campo">
+                        <label for="Nome completo"></label>
+                        <input type="text" id="nome" name="nome"
+                        placeholder="Ex: Bea Riquelme"
+                        required minlength="3" maxlength="100">
+                    </div>
+                    <div class="campo">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email"
+                        placeholder="Ex: Bea@gmail.com"required> 
+                    </div>
+                    <div class="campo">
+                        <label for="nascimento">Data de nascimento</label>
+                        <input type="date" id="nascimento" name="nascimento"
+                        max="Ex: 10/08/2008">
+                    </div>
+                </fieldset>
+                <fieldset>
+                    <legend>Dados Profissionais</legend>
+
+                    <div class="campo">
+                        <label for="cargo">Cargo *</label>
+                        <select name="cargo" id="cargo" required>
+                        <option value="" selected</option>
+                        <option value="design">Desenvolvedor</option>
+                        <option value="design">Designer</option>
+                        <option value="qa">QA</option>
+                        <option value="pm">Product Manager</option>
+                    </select>
+                    </div>
+                    <div class="campo">
+                        <label for="Salario">Salario pretendido (R$)</label>
+                        <input type="number" id="salario" name="salario"
+                        min="1500" step="100" placeholder="4000">
+
+                    </div>
+                    
+                </fieldset>
+
+            </form>
+        </section>
+
+
+
+
+
+        
+        <section id="lista">
+            <h2>Cadastros Realizados</h2>
+            <article class="card-cadastro">
+                <h3>Bea Riquelme</h3>
+                <p><strong>Cargo:</strong>Desenvolvedor</p>
+                <p><strong>Email:</strong>Bia@email.com</p>
+                <time datetime="2026-08-10">10 de agosto de 2026</time>
+
+            </article>
+        </section>
+    </main>
+    <footer>
+        <p>SESI / SENAI SIG-DF &copy;2026</p>
+    </footer>
+</body>
+</html>
